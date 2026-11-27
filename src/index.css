@@ -1,0 +1,34 @@
+ @import "tailwindcss";
+      
+   .wave-letter {
+  display: inline-block;
+  animation: waveMove 1s ease-in-out infinite;
+}
+
+@keyframes waveMove {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-2px);
+  }
+}   
+      
+
+ 
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
