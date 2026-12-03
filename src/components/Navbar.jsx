@@ -1,6 +1,6 @@
-import { hover } from 'framer-motion'
+
 import React from 'react'
-import { NavLink } from 'react-router'
+import { NavLink } from 'react-router-dom'
 
 export const Navbar = () => {
      const linkStyle = ({ isActive }) => 

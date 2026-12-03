@@ -5,7 +5,7 @@ import Projects from './Projects'
 import Contact from './pages/Contact'
 import { h2 } from 'framer-motion/client'
 import Home from './components/Home'
-import { BrowserRouter, Route, Routes } from 'react-router'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Work from './pages/Work'
 
 
